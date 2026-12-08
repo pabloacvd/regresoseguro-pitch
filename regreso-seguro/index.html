@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regreso Seguro - Que volver a casa no signifique elegir entre la seguridad y el auto</title>
+  <meta name="description" content="Regreso Seguro: un servicio que lleva a la persona y también a su auto, de vuelta a casa.">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body data-theme="night">
+
+  <header class="rs-header" role="banner">
+    <div class="rs-header__brand">
+      <span class="rs-header__name" id="hdr-name">Regreso Seguro</span>
+      <span class="rs-header__sep" aria-hidden="true">-</span>
+      <span class="rs-header__tag" id="hdr-tag">Que volver a casa no signifique elegir entre la seguridad y el auto</span>
+    </div>
+    <div class="rs-header__bar" aria-hidden="true"><div class="rs-header__fill" id="hdr-fill"></div></div>
+  </header>
+
+  <main id="main-content">
+    <div class="stage" id="stage" aria-hidden="false"></div>
+
+    <section class="phones" id="phones" aria-label="Capturas reales del MVP"></section>
+
+    <section class="funding" id="funding" aria-label="Barra de fondeo">
+      <p class="funding__title" id="fund-title"></p>
+      <div class="funding__bar" role="img" id="fund-bar">
+        <div class="funding__seg funding__seg--raised" id="fund-raised-seg"><div class="funding__fill" id="fund-raised"></div></div>
+        <div class="funding__seg funding__seg--ask" id="fund-ask-seg"><div class="funding__fill" id="fund-ask"></div></div>
+      </div>
+      <div class="funding__legend">
+        <div><strong id="fund-raised-label"></strong><span class="k">ya conseguidos</span></div>
+        <div class="ask" style="text-align:right"><strong id="fund-ask-label"></strong><span class="k">lo que buscamos hoy</span></div>
+      </div>
+      <p class="funding__done" id="fund-done" aria-live="polite"></p>
+    </section>
+
+    <section class="track" id="track" aria-label="La historia">
+      <noscript><p style="position:relative;z-index:99;padding:5rem 2rem;color:#fff;font-family:sans-serif">Esta presentación necesita JavaScript.</p></noscript>
+    </section>
+  </main>
+
+  <div class="tag-ai" id="tag-ai">Escenas ilustrativas, generadas con IA</div>
+  <div class="hint" id="hint" aria-hidden="true">Desplazá para avanzar<span class="hint__chev"></span></div>
+
+  <script src="./engine/app.js"></script>
+  <script>
+    /* STORY-LOADER:START */
+    fetch('./story.json').then(function (r) { return r.json(); }).then(function (s) { window.RegresoSeguro.start(s); });
+    /* STORY-LOADER:END */
+  </script>
+</body>
+</html>

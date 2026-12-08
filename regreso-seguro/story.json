@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "brand": "Regreso Seguro",
+    "tagline": "Que volver a casa no signifique elegir entre la seguridad y el auto",
+    "title": "Regreso Seguro - Que volver a casa no signifique elegir entre la seguridad y el auto",
+    "mode": "especifico",
+    "language": "es",
+    "readingTimeMinutes": 5,
+    "world": "Una noche de sabado en CABA, desde la puerta del restaurante hasta la puerta de casa",
+    "illustrativeLabel": "Escenas ilustrativas, generadas con IA"
+  },
+  "claims": [
+    { "id": "c00", "statement": "Nicolás González (31 años) es un personaje ilustrativo basado en el user persona del equipo", "source": "User persona del equipo", "status": "illustrative" },
+    { "id": "c01", "statement": "80,1 % dejó el auto estacionado al menos una vez en el último año por haber tomado", "source": "Encuesta online anónima del equipo: 375 respuestas, 211 del segmento objetivo", "status": "client-validated" },
+    { "id": "c02", "statement": "80,6 % descartó un lugar por no tener cómo volver con su auto", "source": "Encuesta online anónima del equipo: 375 respuestas, 211 del segmento objetivo", "status": "client-validated" },
+    { "id": "c03", "statement": "81 % querría salir en su auto sabiendo que puede volver con él sin manejar", "source": "Encuesta online anónima del equipo: 375 respuestas, 211 del segmento objetivo", "status": "client-validated" },
+    { "id": "c04", "statement": "37,9 % dejaría manejar su auto a otra persona sin condiciones", "source": "Encuesta online anónima del equipo: 375 respuestas, 211 del segmento objetivo", "status": "client-validated" },
+    { "id": "c05", "statement": "52,1 % tiene alta disposición a pagar por volver con su propio vehículo (no sale en pantalla; respaldo para el Q&A)", "source": "Encuesta online anónima del equipo", "status": "client-validated" },
+    { "id": "c06", "statement": "La Ley 27.714 prohíbe conducir con alcoholemia superior a cero", "source": "Ley 27.714, Decreto 254/2023, Boletín Oficial 03/05/2023", "status": "sourced" },
+    { "id": "c07", "statement": "~11 personas por día mueren en siniestros viales en Argentina (1.938 en el 1.er semestre de 2026). Dato preliminar, sin CABA y sin separar por alcohol", "source": "ANSV, informe preliminar del 1.er semestre 2026", "status": "sourced" },
+    { "id": "c08", "statement": "375 respuestas, 4 sprints, 53 de 53 historias terminadas y MVP publicado", "source": "The Pitch del equipo (26/11/2026)", "status": "client-validated" },
+    { "id": "c09", "statement": "Necesidad de 31.810 USD en el primer año, 21.810 ya conseguidos, pedido de 10.000 USD y 20 % del resultado neto acumulado en 2 años", "source": "Excel del equipo (hoja Optimista) y confirmación del equipo", "status": "client-validated" },
+    { "id": "c10", "statement": "Proyección de ~11.600 USD en 2 años (20 % de 58.006 USD), escenario optimista", "source": "Excel del equipo (hoja Optimista), resultado acumulado Q8", "status": "client-validated" },
+    { "id": "c11", "statement": "Modelo de ingresos: comisión por viaje y membresía Pack Fin de Semana", "source": "The Pitch y confirmación del equipo", "status": "client-validated" },
+    { "id": "c12", "statement": "En la investigación del equipo no se encontró una alternativa que lleve a la persona y a su auto juntos", "source": "Investigación del equipo", "status": "client-validated" }
+  ],
+  "gate": {
+    "afterStep": 6,
+    "question": "Si 8 de cada 10 personas con este perfil ya vivieron esto y nadie lo resuelve, ¿estamos frente a un problema real y sin dueño? ¿Estamos a orillas de un océano azul?",
+    "claimRefs": ["c02"],
+    "meaning": "Único cambio global de la historia: la noche azul amanece y la luz pasa de fría a cálida"
+  },
+  "overlays": {
+    "phones": [
+      { "src": "assets/img/mvp-01-origen-destino.jpg", "caption": "Elegís el destino", "alt": "Captura del MVP: pantalla de destino con mapa de Buenos Aires" },
+      { "src": "assets/img/mvp-02-resumen.jpg", "caption": "Revisás el resumen y la tarifa", "alt": "Captura del MVP: resumen del servicio con origen, destino, vehículo y tarifa estimada" },
+      { "src": "assets/img/mvp-03-estado.jpg", "caption": "Seguís el viaje", "alt": "Captura del MVP: estado del viaje, buscando conductor" }
+    ],
+    "phonesNote": "Capturas reales del MVP",
+    "funding": {
+      "total": 31810,
+      "raised": 21810,
+      "ask": 10000,
+      "title": "Necesidades del primer año",
+      "totalLabel": "31.810 USD",
+      "raisedLabel": "21.810 USD conseguidos",
+      "askLabel": "10.000 USD, el aporte que buscamos",
+      "doneLabel": "Primer año completo"
+    }
+  },
+  "acts": [
+    {
+      "number": 1,
+      "name": "¿Por qué cambiar?",
+      "theme": "night",
+      "scenes": [
+        {
+          "name": "La puerta del restaurante",
+          "image": "assets/img/img-01-calle-noche.jpg",
+          "objectX": 55,
+          "alt": "De noche, en Palermo, Nicolás sale de un restaurante; su auto gris espera estacionado en la puerta.",
+          "steps": [
+            {
+              "beat": "ordinary-world",
+              "text": "Sábado, 23:40, Palermo. Nicolás tiene 31 años y un auto que cuida como el primer día. Sale con su grupo, como casi todos los fines de semana. Esta noche, el auto lo espera en la puerta.",
+              "note": "Nicolás es un personaje basado en nuestro user persona",
+              "claimRefs": ["c00"],
+              "camera": { "zoom": [1.0, 1.1], "focus": [55, 55] },
+              "meaning": "Presenta al héroe y lo que le importa"
+            }
+          ]
+        },
+        {
+          "name": "El brindis",
+          "image": "assets/img/img-02-brindis-llaves.jpg",
+          "objectX": 52,
+          "alt": "Un brindis entre amigos en la mesa; en primer plano, las llaves del auto de Nicolás.",
+          "steps": [
+            {
+              "beat": "trigger",
+              "text": "Hace poco, un conocido suyo tuvo problemas legales por manejar habiendo tomado. La ley nacional de Alcohol Cero prohíbe conducir con cualquier cantidad de alcohol en sangre. Nicolás lo sabe y quiere cumplirla.",
+              "claimRefs": ["c06"],
+              "camera": { "zoom": [1.1, 1.35], "focus": [52, 80] },
+              "meaning": "El riesgo es legal y de imagen: la cámara va del brindis a las llaves"
+            }
+          ]
+        },
+        {
+          "name": "El taxi se va",
+          "image": "assets/img/img-03-taxi-luneta.jpg",
+          "objectX": 55,
+          "alt": "Visto desde la luneta de un taxi, el auto de Nicolás queda estacionado en la calle mientras el taxi se aleja.",
+          "steps": [
+            {
+              "beat": "friction",
+              "symptom": "A",
+              "beatLabel": "Síntoma A",
+              "text": "Pide un Uber o un taxi. Él vuelve a casa, pero su auto no: queda toda la noche en la calle y mañana hay que ir a buscarlo. El 80% de las personas como Nicolás, dejan el auto estacionado por haber tomado.",
+              "claimRefs": ["c01"],
+              "camera": { "zoom": [1.3, 1.0], "focus": [55, 50] },
+              "meaning": "Desconexión: la persona y el auto se separan, la cámara se aleja y el auto se achica"
+            }
+          ]
+        },
+        {
+          "name": "El plan cancelado",
+          "image": "assets/img/img-04-sofa-plan-cancelado.jpg",
+          "objectX": 60,
+          "alt": "Nicolás en el sofá de su casa, con el plan de la noche cancelado.",
+          "steps": [
+            {
+              "beat": "friction",
+              "symptom": "B",
+              "beatLabel": "Síntoma B",
+              "text": "Otras noches directamente no sale. 8 de cada 10 personas descartan un plan porque no tenían cómo volver con su auto. El grupo sale igual, y Nicolás se queda en casa.",
+              "claimRefs": ["c02"],
+              "camera": { "zoom": [1.05, 1.15], "focus": [60, 55], "dim": [1, 0.55], "blur": [0, 3] },
+              "meaning": "Se pierde el plan, no solo el auto: la imagen se oscurece y se desenfoca"
+            }
+          ]
+        },
+        {
+          "name": "Las llaves",
+          "image": "assets/img/img-05-llaves-volante.jpg",
+          "objectX": 32,
+          "alt": "Las llaves del auto sobre el volante, en la oscuridad.",
+          "steps": [
+            {
+              "beat": "friction",
+              "symptom": "C",
+              "beatLabel": "Síntoma C",
+              "text": "Y a veces se la juega: \"son pocas cuadras\". Es la peor opción. En Argentina mueren, en promedio, 11 personas por día en siniestros viales.",
+              "claimRefs": ["c07"],
+              "camera": { "zoom": [1.1, 1.4], "focus": [32, 45] },
+              "meaning": "El riesgo real de manejar igual: zoom lento sobre las llaves en la oscuridad"
+            }
+          ]
+        },
+        {
+          "name": "El auto solo",
+          "image": "assets/img/img-06-auto-solo-multa.jpg",
+          "objectX": 55,
+          "fadeMs": 1800,
+          "alt": "El auto de Nicolás, solo bajo una luz de calle, con una multa en el parabrisas.",
+          "steps": [
+            {
+              "beat": "refusal",
+              "text": "Nicolás tiene tres opciones: dejar el auto, cancelar la salida o salir sin auto. En nuestra investigación no encontramos nada que lleve a la persona y a su auto, juntos, a casa.",
+              "claimRefs": ["c12"],
+              "camera": { "zoom": [1.15, 1.0], "focus": [55, 60] },
+              "meaning": "Nadie resuelve las dos cosas: el auto queda solo y la cámara se aleja"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "¿Por qué Regreso Seguro?",
+      "theme": "dawn",
+      "scenes": [
+        {
+          "name": "Amanece",
+          "image": "assets/img/img-07-calle-amanecer.jpg",
+          "objectX": 47,
+          "fadeMs": 1800,
+          "alt": "La misma calle al amanecer, con luz cálida; el auto de Nicolás espera.",
+          "steps": [
+            {
+              "beat": "criteria",
+              "text": "Una solución real lleva a la persona y a su auto, y se gana la confianza. Solo 4 de cada 10 dejarían manejar su auto sin condiciones. Por eso Regreso Seguro compite por confianza, no por precio.",
+              "claimRefs": ["c04"],
+              "camera": { "zoom": [1.06, 1.16], "focus": [47, 55], "rotate": [1, 0] },
+              "meaning": "El criterio de decisión es la confianza: la cámara orbita hacia el asiento del conductor"
+            }
+          ]
+        },
+        {
+          "name": "Los dos llegan juntos",
+          "image": "assets/img/img-08-acompanante.jpg",
+          "objectX": 50,
+          "alt": "Nicolás viaja de acompañante mientras un conductor maneja su auto por la ciudad.",
+          "steps": [
+            {
+              "beat": "solution-in-context",
+              "mirrors": "A",
+              "beatLabel": "Responde al síntoma A",
+              "text": "Desde el celular pedís un conductor validado. Él maneja tu auto y vos vas de acompañante. Los dos llegan juntos a tu casa: el auto ya no queda atrás.",
+              "camera": { "zoom": [1.1, 1.2], "focus": [40, 50], "focusTo": [60, 50] },
+              "meaning": "Responde al síntoma A: el recorrido en auto acompaña a Nicolás en vez de dejarlo atrás"
+            }
+          ]
+        },
+        {
+          "name": "La entrega de llaves",
+          "image": "assets/img/img-09-entrega-llaves.jpg",
+          "objectX": 55,
+          "alt": "Nicolás entrega las llaves de su auto al conductor en la puerta del restaurante.",
+          "steps": [
+            {
+              "beat": "solution-in-context",
+              "mirrors": "B",
+              "beatLabel": "Responde al síntoma B",
+              "text": "Inmediato o programado, con la tarifa visible antes de confirmar. 8 de cada 10 querrían salir en su auto sabiendo que pueden volver con él. Nicolás sale sin resignar ningún plan.",
+              "claimRefs": ["c03"],
+              "camera": { "zoom": [1.05, 1.25], "focus": [60, 55] },
+              "meaning": "Responde al síntoma B: Nicolás entrega las llaves y el plan sigue en pie"
+            }
+          ]
+        },
+        {
+          "name": "El checklist",
+          "image": "assets/img/img-10-checklist.jpg",
+          "objectX": 30,
+          "alt": "El conductor revisa el auto con un checklist y un alcoholímetro antes de salir.",
+          "steps": [
+            {
+              "beat": "solution-in-context",
+              "mirrors": "C",
+              "beatLabel": "Responde al síntoma C",
+              "text": "Chofer con identidad, licencia y antecedentes validados. Test de alcoholemia registrado, checklist del auto, seguimiento en vivo y botón de emergencia. Nadie se la juega, y todo queda registrado.",
+              "camera": { "zoom": [1.1, 1.4], "focus": [30, 55] },
+              "meaning": "Responde al síntoma C: el zoom va al detalle que da seguridad"
+            }
+          ]
+        },
+        {
+          "name": "El producto ya existe",
+          "image": "assets/img/img-11-ciudad-aerea.jpg",
+          "objectX": 50,
+          "alt": "Vista aérea de la ciudad de noche, con rutas iluminadas, desenfocada detrás de las capturas del MVP.",
+          "steps": [
+            {
+              "beat": "differentiators",
+              "beatLabel": "Prueba",
+              "special": "phones",
+              "tall": 1.5,
+              "text": "Validamos el problema con 375 respuestas. Después, cuatro sprints: 53 de 53 historias terminadas y un MVP publicado, con vistas de pasajero y de chofer. El producto ya existe.",
+              "claimRefs": ["c08"],
+              "camera": { "zoom": [1.1, 1.1], "focus": [50, 50], "dim": [0.45, 0.45], "blur": [4, 4] },
+              "meaning": "Prueba: las capturas reales del MVP suben a escena sobre la ciudad desenfocada"
+            },
+            {
+              "beat": "differentiators",
+              "beatLabel": "Rechazo y modelo",
+              "text": "Hoy ninguna alternativa lleva a la persona y al auto juntos. Ganamos con una comisión por cada viaje, una membresía opcional, y el Pack Fin de Semana, para quienes salen seguido.",
+              "claimRefs": ["c11", "c12"],
+              "camera": { "zoom": [1.1, 1.0], "focus": [50, 50], "dim": [0.45, 1], "blur": [4, 0] },
+              "meaning": "Ninguna alternativa resuelve las dos cosas: la ciudad se despeja y se ve el mercado completo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "¿Y ahora?",
+      "theme": "cream",
+      "scenes": [
+        {
+          "name": "La puerta de casa",
+          "image": "assets/img/img-12-llegada-casa.jpg",
+          "objectX": 42,
+          "alt": "Al amanecer, Nicolás llega a la puerta de su casa y su auto llega con él.",
+          "steps": [
+            {
+              "beat": "new-world",
+              "mirrorOf": 1,
+              "text": "Misma noche, 03:10. Nicolás llega a su casa y su auto llega con él. Nadie manejó tomado y nadie tuvo que volver a buscar nada.",
+              "camera": { "zoom": [1.1, 1.0], "focus": [42, 45] },
+              "meaning": "Antes y después en el mismo lugar: repite la composición del paso 1, ahora cálida"
+            },
+            {
+              "beat": "next-step",
+              "beatLabel": "El pedido",
+              "special": "funding-ask",
+              "tall": 1.3,
+              "text": "Necesitamos 31.810 USD para operar el primer año. Ya conseguimos más del 60%. Necesitamos 10.000 USD. A cambio, te ofrecemos el 20% del resultado neto acumulado durante los primeros dos años.",
+              "claimRefs": ["c09"],
+              "camera": { "zoom": [1.0, 1.0], "focus": [42, 45] },
+              "meaning": "La decisión: aparece la barra de fondeo con lo conseguido y lo que falta"
+            },
+            {
+              "beat": "next-step",
+              "beatLabel": "Cierre",
+              "special": "funding-close",
+              "text": "En la proyección del escenario optimista, eso equivale a unos 11.600 USD en dos años. Ahora tenemos 10-15 minutos para revisar todo el proyecto y los números en detalle. ¿Seguimos?",
+              "claimRefs": ["c10"],
+              "camera": { "zoom": [1.0, 1.0], "focus": [42, 45] },
+              "meaning": "Cierre y llamado a la acción: la barra se completa y la escena queda en el amanecer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
