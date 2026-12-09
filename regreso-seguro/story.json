@@ -31,6 +31,11 @@
     "meaning": "Único cambio global de la historia: la noche azul amanece y la luz pasa de fría a cálida"
   },
   "overlays": {
+    "jira": {
+      "src": "assets/img/user-stories-by-sprint.png",
+      "alt": "Reporte de Jira: 53 historias de usuario distribuidas a lo largo de 4 sprints",
+      "note": "Reporte de Jira"
+    },
     "phones": [
       { "src": "assets/img/mvp-01-origen-destino.jpg", "caption": "Elegís el destino", "alt": "Captura del MVP: pantalla de destino con mapa de Buenos Aires" },
       { "src": "assets/img/mvp-02-resumen.jpg", "caption": "Revisás el resumen y la tarifa", "alt": "Captura del MVP: resumen del servicio con origen, destino, vehículo y tarifa estimada" },
@@ -228,25 +233,27 @@
           "name": "El producto ya existe",
           "image": "assets/img/img-11-ciudad-aerea.jpg",
           "objectX": 50,
-          "alt": "Vista aérea de la ciudad de noche, con rutas iluminadas, desenfocada detrás de las capturas del MVP.",
+          "alt": "Vista aérea de la ciudad de noche, con rutas iluminadas, desenfocada detrás de los reportes y capturas del MVP.",
           "steps": [
             {
               "beat": "differentiators",
               "beatLabel": "Prueba",
-              "special": "phones",
+              "special": "jira",
               "tall": 1.5,
               "text": "Validamos el problema con 375 respuestas. Después, cuatro sprints: 53 de 53 historias terminadas y un MVP publicado, con vistas de pasajero y de chofer. El producto ya existe.",
               "claimRefs": ["c08"],
               "camera": { "zoom": [1.1, 1.1], "focus": [50, 50], "dim": [0.45, 0.45], "blur": [4, 4] },
-              "meaning": "Prueba: las capturas reales del MVP suben a escena sobre la ciudad desenfocada"
+              "meaning": "Prueba: el reporte de Jira con las 53 historias y sprints sube a escena sobre la ciudad desenfocada"
             },
             {
               "beat": "differentiators",
               "beatLabel": "Modelo de negocio",
+              "special": "phones",
+              "tall": 1.5,
               "text": "Hoy ninguna alternativa lleva a la persona y al auto juntos. Ganamos con una comisión por cada viaje, una membresía opcional, y el Pack Fin de Semana, para quienes salen seguido.",
               "claimRefs": ["c11", "c12"],
-              "camera": { "zoom": [1.1, 1.0], "focus": [50, 50], "dim": [0.45, 1], "blur": [4, 0] },
-              "meaning": "Ninguna alternativa resuelve las dos cosas: la ciudad se despeja y se ve el mercado completo"
+              "camera": { "zoom": [1.1, 1.1], "focus": [50, 50], "dim": [0.45, 0.45], "blur": [4, 4] },
+              "meaning": "Modelo de negocio: las capturas reales del MVP suben a escena sobre la ciudad desenfocada"
             }
           ]
         }

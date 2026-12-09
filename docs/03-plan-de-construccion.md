@@ -29,7 +29,7 @@
 | Texto | Panel translúcido (vidrio esmerilado) abajo a la izquierda, máx. ~34 rem, tamaño grande para videollamada |
 | Header | Fijo, 48 px: **Regreso Seguro** en negrita + " - " + "Que volver a casa no signifique elegir entre la seguridad y el auto". Se corta con "…" en pantallas chicas. Barra de progreso ámbar debajo |
 | Rótulos | "Escenas ilustrativas, generadas con IA" (esquina inferior derecha). En el paso 1: "Nicolás es un personaje basado en nuestro user persona" |
-| Escenas especiales | **Paso 11:** 3 capturas reales del MVP suben sobre IMG-11 desenfocada. **Pasos 14 y 15:** barra de fondeo (21.810 llena, 10.000 por completar) |
+| Escenas especiales | **Paso 11:** Reporte de Jira (53 historias por sprints) sube sobre IMG-11 desenfocada. **Paso 12:** 3 capturas reales del MVP suben sobre IMG-11 desenfocada. **Pasos 14 y 15:** barra de fondeo (21.810 llena, 10.000 por completar) |
 | Accesibilidad | Contraste AA, `alt` por escena, navegación por teclado, `prefers-reduced-motion` (sin zoom ni fundidos largos), texto siempre legible |
 | Responsive | Optimizado para 16:9 (1920×1080 y 1366×768). Funciona en celular (390 px) |
 
@@ -47,8 +47,8 @@
 | 8 | IMG-08 | 1,10 → 1,20 | Paneo −3 % → +3 % | — |
 | 9 | IMG-09 | 1,05 → 1,25 | 60 % / 55 % | — |
 | 10 | IMG-10 | 1,10 → 1,40 | 55 % / 55 % | Zoom al detalle |
-| 11 | IMG-11 | 1,10 | — | Desenfocada y atenuada; suben las capturas |
-| 12 | IMG-11 | 1,15 → 1,00 | 50 % / 50 % | Se despeja; las rutas se iluminan (solo si queda bien) |
+| 11 | IMG-11 | 1,10 | — | Desenfocada y atenuada; sube el gráfico de Jira |
+| 12 | IMG-11 | 1,10 | — | Desenfocada y atenuada; suben las capturas del MVP |
 | 13 | IMG-12 | 1,10 → 1,00 | 60 % / 55 % | Espejo del paso 1 (que va de 1,00 a 1,10) |
 | 14 | IMG-12 | 1,00 | — | Aparece la barra de fondeo |
 | 15 | IMG-12 | 1,00 | — | La barra se completa |

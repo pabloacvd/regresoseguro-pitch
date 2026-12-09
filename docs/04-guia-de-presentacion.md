@@ -44,8 +44,8 @@ Ritmo: unos 20 segundos por paso. Leé en voz alta solo el comienzo de cada paso
 | 8 | 0:20 | "Los dos llegan juntos." | Nicolás de acompañante |
 | 9 | 0:20 | "Sale sin resignar ningún plan." | Entrega de llaves |
 | 10 | 0:20 | "Nadie se la juega y todo queda registrado." | Zoom al checklist |
-| 11 | 0:35 | "El producto ya existe." Dejá ver las tres capturas del MVP | Capturas reales |
-| 12 | 0:20 | "No encontramos nada que lleve a la persona y al auto juntos. Ganamos por comisión y membresía." | Ciudad despejada |
+| 11 | 0:30 | "El producto ya existe." Dejá ver el reporte de Jira con las 53 historias y 4 sprints | Reporte de Jira |
+| 12 | 0:30 | "No encontramos nada que lleve a la persona y al auto juntos. Ganamos por comisión y membresía." Dejá ver las capturas del MVP | Capturas del MVP |
 | 13 | 0:20 | "Misma noche, 03:10. Misma calle, otra luz." | Espejo del paso 1 |
 | 14 | 0:30 | "Necesitamos 31.810. Ya tenemos 21.810. Nos faltan 10.000 y ofrecemos el 20 %." | Barra de fondeo |
 | 15 | 0:30 | "Eso equivale a unos 11.600 USD en dos años, en nuestra proyección optimista. ¿Seguimos?" | La barra se completa |

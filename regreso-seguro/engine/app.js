@@ -12,7 +12,7 @@
   var REDUCED = mq.matches;
 
   /* Posición de aterrizaje (progreso dentro del paso) al navegar con teclado */
-  var LAND = { phones: 0.8, 'funding-ask': 0.7, 'funding-close': 0.8 };
+  var LAND = { jira: 0.8, phones: 0.8, 'funding-ask': 0.7, 'funding-close': 0.8 };
   var ROMAN = { 1: 'I', 2: 'II', 3: 'III' };
 
   function mk(tag, cls, text) {
@@ -107,7 +107,25 @@
       it.card = card;
     });
 
-    /* ---------- Capturas del MVP ---------- */
+    /* ---------- Gráfico de Jira (paso 11) ---------- */
+    var jiraEl = $('jira-report');
+    var jiraFig = $('jira-figure');
+    if (jiraEl && story.overlays.jira) {
+      var jImg = $('jira-img');
+      if (jImg) {
+        jImg.src = story.overlays.jira.src;
+        jImg.alt = story.overlays.jira.alt;
+        jImg.decoding = 'async';
+        jImg.draggable = false;
+      }
+      var jNote = $('jira-note');
+      if (jNote) {
+        jNote.textContent = story.overlays.jira.note || 'Reporte de Jira';
+      }
+      jiraEl.setAttribute('aria-hidden', 'true');
+    }
+
+    /* ---------- Capturas del MVP (paso 12) ---------- */
     var phonesEl = $('phones');
     var phoneEls = [];
     story.overlays.phones.forEach(function (ph) {
@@ -207,6 +225,18 @@
         showLayer(it.layer);
         body.setAttribute('data-theme', it.act.theme);
         special = it.step.special || null;
+      }
+
+      /* Gráfico de Jira */
+      var jiraOn = special === 'jira';
+      if (jiraEl) {
+        jiraEl.style.opacity = jiraOn ? 1 : 0;
+        jiraEl.setAttribute('aria-hidden', jiraOn ? 'false' : 'true');
+        if (jiraOn && jiraFig) {
+          var ja = REDUCED ? 1 : ease(clamp((p - 0.1) / 0.28, 0, 1));
+          jiraFig.style.opacity = ja;
+          jiraFig.style.transform = 'translateY(' + ((1 - ja) * 50).toFixed(1) + 'px)';
+        }
       }
 
       /* Capturas del MVP */

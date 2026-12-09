@@ -128,7 +128,7 @@ flat.forEach(({ act, scene, step, n }) => {
     if (!step.mirrors) err(`${id}: solution-in-context sin "mirrors"`);
     else mirrors[step.mirrors] = n;
   }
-  if (step.special && !['phones', 'funding-ask', 'funding-close'].includes(step.special)) {
+  if (step.special && !['jira', 'phones', 'funding-ask', 'funding-close'].includes(step.special)) {
     err(`${id}: special desconocido "${step.special}"`);
   }
 });
@@ -153,6 +153,10 @@ claimIds.forEach((c) => { if (!usedClaims.has(c)) warn(`Afirmación ${c} no se u
 
 /* ---- overlays ---- */
 const ov = story.overlays || {};
+if (ov.jira) {
+  if (!ov.jira.src || !fileExists(ov.jira.src)) err(`Gráfico Jira inexistente: ${ov.jira.src}`);
+  if (!ov.jira.alt) err(`Gráfico Jira sin alt: ${ov.jira.src}`);
+}
 (ov.phones || []).forEach((p) => {
   if (!p.src || !fileExists(p.src)) err(`Captura MVP inexistente: ${p.src}`);
   if (!p.alt) err(`Captura MVP sin alt: ${p.src}`);

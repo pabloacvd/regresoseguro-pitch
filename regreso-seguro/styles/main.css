@@ -97,7 +97,15 @@ body[data-theme="cream"] .card__pill { color: #FFF8EC; }
 .hint__chev { display: block; width: 14px; height: 14px; margin: 0.3rem auto 0; border-right: 2px solid var(--amber); border-bottom: 2px solid var(--amber); transform: rotate(45deg); animation: bob 1.6s ease-in-out infinite; }
 @keyframes bob { 0%,100% { transform: translateY(0) rotate(45deg); } 50% { transform: translateY(5px) rotate(45deg); } }
 
-/* ---------- Capturas del MVP (paso 11) ---------- */
+/* ---------- Gráfico de Jira (paso 11) ---------- */
+.jira-report { position: fixed; z-index: 20; left: calc(var(--panel-w) + 4rem); right: 2.5rem; top: calc(var(--header-h) + 2rem); bottom: 2rem;
+  display: flex; align-items: center; justify-content: center; pointer-events: none; opacity: 0; }
+.jira-report__figure { width: 100%; max-width: 58rem; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; opacity: 0; will-change: transform, opacity; }
+.jira-report__img-wrap { width: 100%; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.18); box-shadow: 0 24px 60px rgba(0,0,0,0.6); background: #0d121f; }
+.jira-report img { width: 100%; height: auto; max-height: min(58vh, 500px); object-fit: contain; display: block; }
+.jira-report__note { font-family: var(--font-ui); font-size: clamp(0.78rem, 0.72rem + 0.2vw, 0.92rem); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--amber); text-shadow: 0 1px 8px rgba(0,0,0,0.8); text-align: center; margin: 0; }
+
+/* ---------- Capturas del MVP (paso 12) ---------- */
 .phones { position: fixed; z-index: 20; left: calc(var(--panel-w) + 5rem); right: 2rem; top: calc(var(--header-h) + 2.5rem); height: min(52vh, calc((100vw - var(--panel-w) - 9rem) / 2.1));
   display: flex; align-items: flex-start; justify-content: center; gap: 1.5rem; pointer-events: none; opacity: 0; }
 .phone { height: 100%; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 0.6rem; opacity: 0; will-change: transform, opacity; }
@@ -133,6 +141,9 @@ body[data-theme="cream"] .card__pill { color: #FFF8EC; }
   .card--gate .card__text { font-size: 1.2rem; }
   .tag-ai { right: 0.6rem; bottom: 0.5rem; font-size: 0.66rem; }
   .hint { display: none; }
+  .jira-report { left: 0.75rem; right: 0.75rem; top: calc(var(--header-h) + 0.75rem); bottom: auto; height: auto; }
+  .jira-report img { max-height: 28vh; }
+  .jira-report__note { font-size: 0.72rem; }
   .phones { left: 0.75rem; right: 0.75rem; top: calc(var(--header-h) + 0.75rem); height: min(30vh, calc((100vw - 3rem) / 2.1)); gap: 0.6rem; }
   .phones__note { display: none; }
   .funding { left: 0.75rem; right: 0.75rem; top: calc(var(--header-h) + 1.25rem); transform: none; padding: 0.9rem 1rem 1rem; }

@@ -24,6 +24,7 @@ const safeScript = (s) => s.replace(/<\/(script)/gi, '<\\/$1').replace(/<!--/g, 
 const story = JSON.parse(read('story.json'));
 const inlineImg = (o, k) => { if (o[k]) o[k] = dataUri(o[k]); };
 story.acts.forEach((a) => a.scenes.forEach((s) => inlineImg(s, 'image')));
+if (story.overlays.jira) inlineImg(story.overlays.jira, 'src');
 story.overlays.phones.forEach((p) => inlineImg(p, 'src'));
 
 /* 2. CSS con tipografías incrustadas */

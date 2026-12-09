@@ -47,8 +47,8 @@
 | 8 | `solution-in-context` | Desde el celular pedís un conductor validado. Él maneja tu auto y vos vas de acompañante. Los dos llegan juntos a tu casa: el auto ya no queda atrás. | IMG-08 · recorrido en auto por la ciudad | Síntoma A | — |
 | 9 | `solution-in-context` | Inmediato o programado, con la tarifa visible antes de confirmar. 8 de cada 10 querrían salir en su auto sabiendo que pueden volver con él. Nicolás sale sin resignar ningún plan. | IMG-09 · entrega de llaves en la puerta del restaurante | Síntoma B | c03 |
 | 10 | `solution-in-context` | Chofer con identidad, licencia y antecedentes validados. Test de alcoholemia registrado, checklist del auto, seguimiento en vivo y botón de emergencia. Nadie se la juega, y todo queda registrado. | IMG-10 · revisión del auto, zoom en el detalle | Síntoma C | — |
-| 11 | `differentiators` | Validamos el problema con 375 respuestas. Después, cuatro sprints: 53 de 53 historias terminadas y un MVP publicado, con vistas de pasajero y de chofer. El producto ya existe. | Capturas reales del MVP suben a escena | Prueba | c08 |
-| 12 | `differentiators` | Hoy ninguna alternativa lleva a la persona y al auto juntos. Ganamos con una comisión por cada viaje, una membresía opcional, y el Pack Fin de Semana, para quienes salen seguido. | IMG-11 · vista nocturna de la ciudad, las rutas se iluminan | Rechazo | c11, c12 |
+| 11 | `differentiators` | Validamos el problema con 375 respuestas. Después, cuatro sprints: 53 de 53 historias terminadas y un MVP publicado, con vistas de pasajero y de chofer. El producto ya existe. | Reporte de Jira (53 historias por epic/assignee en 4 sprints) sube a escena | Prueba | c08 |
+| 12 | `differentiators` | Hoy ninguna alternativa lleva a la persona y al auto juntos. Ganamos con una comisión por cada viaje, una membresía opcional, y el Pack Fin de Semana, para quienes salen seguido. | Capturas reales del MVP suben a escena sobre IMG-11 | Modelo de negocio | c11, c12 |
 
 ## ACTO III · ¿Y ahora? (amanecer, luz crema)
 
