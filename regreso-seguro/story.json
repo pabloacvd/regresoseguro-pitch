@@ -242,7 +242,7 @@
             },
             {
               "beat": "differentiators",
-              "beatLabel": "Rechazo y modelo",
+              "beatLabel": "Modelo de negocio",
               "text": "Hoy ninguna alternativa lleva a la persona y al auto juntos. Ganamos con una comisión por cada viaje, una membresía opcional, y el Pack Fin de Semana, para quienes salen seguido.",
               "claimRefs": ["c11", "c12"],
               "camera": { "zoom": [1.1, 1.0], "focus": [50, 50], "dim": [0.45, 1], "blur": [4, 0] },
