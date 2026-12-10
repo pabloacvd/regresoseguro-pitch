@@ -1,0 +1,8 @@
+# Bob / Playwright: artefactos temporales y logs
+.playwright-mcp/
+.bob/tmp/
+.bob/logs/
+*.log
+
+# macOS
+.DS_Store
