@@ -1,0 +1,38 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: Regreso Seguro
+      - generic [aria-hidden] [ref=e5]: "-"
+      - generic [ref=e6]: Que volver a casa no signifique elegir entre la seguridad y el auto
+    - generic "Orador actual" [ref=e7]: Pablo Acevedo Areco
+  - main [ref=e9]:
+    - img "De noche, en Palermo, Nicolás sale de un restaurante; su auto gris espera estacionado en la puerta." [ref=e12]
+    - region [aria-hidden]:
+      - figure:
+        - generic: Reporte de Jira
+    - region [aria-hidden]:
+      - figure:
+        - generic: Elegís el destino
+      - figure:
+        - generic: Revisás el resumen y la tarifa
+      - figure:
+        - generic: Seguís el viaje
+      - paragraph: Capturas reales del MVP
+    - region [aria-hidden]:
+      - paragraph: Necesidades del primer año
+      - generic:
+        - generic:
+          - strong: 21.810 USD conseguidos
+          - text: ya conseguidos
+        - generic:
+          - strong: 10.000 USD, el aporte que buscamos
+          - text: lo que buscamos hoy
+    - region "La historia" [ref=e35]:
+      - article "Paso 1 de 15" [ref=e37]:
+        - paragraph [ref=e38]:
+          - generic [ref=e39]: Acto I · ¿Por qué cambiar?
+          - generic [ref=e40]: 1 / 15
+        - paragraph [ref=e41]: Sábado, 23:40, Palermo. Nicolás tiene 31 años y un auto que cuida como el primer día. Sale con su grupo, como casi todos los fines de semana. Esta noche, el auto lo espera en la puerta.
+        - paragraph [ref=e42]: Nicolás es un personaje basado en nuestro user persona
+  - generic [ref=e58]: Escenas ilustrativas, generadas con IA
+  - generic [aria-hidden]: Desplazá para avanzar
