@@ -31,24 +31,24 @@ Recomendación: usá el teclado. Cada pulsación lleva el paso al lugar exacto d
 
 Ritmo: unos 20 segundos por paso. Leé en voz alta solo el comienzo de cada paso y dejá que el inversor lea el resto. Las pausas valen más que las palabras.
 
-| Paso | Tiempo | Qué decís (idea, no libreto) | Qué mirar |
-|---|---|---|---|
-| 1 | 0:20 | "Les presento a Nicolás. Es un personaje basado en nuestro user persona." | Rótulo del personaje |
-| 2 | 0:20 | "Hay una ley, y él quiere cumplirla." | La cámara va a las llaves |
-| 3 | 0:25 | "Vuelve en taxi, pero el auto se queda. 8 de cada 10 lo vivieron." | El auto se achica |
-| 4 | 0:20 | "O directamente no sale." | La imagen se oscurece |
-| 5 | 0:20 | "O se la juega. Esa es la peor opción." | Zoom a las llaves |
-| 6 | 0:20 | "Tres opciones y ninguna resuelve las dos cosas." | El auto solo |
-| **Gate** | 0:20 | **Leé la pregunta y esperá.** Dejá que el inversor responda, aunque sea con un gesto | La noche amanece |
-| 7 | 0:20 | "Competimos por confianza, no por precio." | Luz cálida |
-| 8 | 0:20 | "Los dos llegan juntos." | Nicolás de acompañante |
-| 9 | 0:20 | "Sale sin resignar ningún plan." | Entrega de llaves |
-| 10 | 0:20 | "Nadie se la juega y todo queda registrado." | Zoom al checklist |
-| 11 | 0:30 | "El producto ya existe." Dejá ver el reporte de Jira con las 53 historias y 4 sprints | Reporte de Jira |
-| 12 | 0:30 | "No encontramos nada que lleve a la persona y al auto juntos. Ganamos por comisión y membresía." Dejá ver las capturas del MVP | Capturas del MVP |
-| 13 | 0:20 | "Misma noche, 03:10. Misma calle, otra luz." | Espejo del paso 1 |
-| 14 | 0:30 | "Necesitamos 31.810. Ya tenemos 21.810. Nos faltan 10.000 y ofrecemos el 20 %." | Barra de fondeo |
-| 15 | 0:30 | "Eso equivale a unos 11.600 USD en dos años, en nuestra proyección optimista. ¿Seguimos?" | La barra se completa |
+| Paso | Orador | Tiempo | Qué decís (idea, no libreto) | Qué mirar |
+|---|---|---|---|---|
+| 1 | Pablo Acevedo Areco | 0:20 | "Les presento a Nicolás. Es un personaje basado en nuestro user persona." | Rótulo del personaje |
+| 2 | Pablo Acevedo Areco | 0:20 | "Hay una ley, y él quiere cumplirla." | La cámara va a las llaves |
+| 3 | Pablo Acevedo Areco | 0:25 | "Vuelve en taxi, pero el auto se queda. 8 de cada 10 lo vivieron." | El auto se achica |
+| 4 | Pablo Acevedo Areco | 0:20 | "O directamente no sale." | La imagen se oscurece |
+| 5 | Pablo Acevedo Areco | 0:20 | "O se la juega. Esa es la peor opción." | Zoom a las llaves |
+| 6 | Pablo Acevedo Areco | 0:20 | "Tres opciones y ninguna resuelve las dos cosas." | El auto solo |
+| **Gate** | Pablo Acevedo Areco | 0:20 | **Leé la pregunta y esperá.** Dejá que el inversor responda, aunque sea con un gesto | La noche amanece |
+| 7 | Jordan Ariel Calle Gutierrez | 0:20 | "Competimos por confianza, no por precio." | Luz cálida |
+| 8 | Jordan Ariel Calle Gutierrez | 0:20 | "Los dos llegan juntos." | Nicolás de acompañante |
+| 9 | Jordan Ariel Calle Gutierrez | 0:20 | "Sale sin resignar ningún plan." | Entrega de llaves |
+| 10 | Jordan Ariel Calle Gutierrez | 0:20 | "Nadie se la juega y todo queda registrado." | Zoom al checklist |
+| 11 | Guido Hernan Campo | 0:30 | "El producto ya existe." Dejá ver el reporte de Jira con las 53 historias y 4 sprints | Reporte de Jira |
+| 12 | Guido Hernan Campo | 0:30 | "No encontramos nada que lleve a la persona y al auto juntos. Ganamos por comisión y membresía." Dejá ver las capturas del MVP | Capturas del MVP |
+| 13 | Nahuel Berensztein | 0:20 | "Misma noche, 03:10. Misma calle, otra luz." | Espejo del paso 1 |
+| 14 | Nahuel Berensztein | 0:30 | "Necesitamos 31.810. Ya tenemos 21.810. Nos faltan 10.000 y ofrecemos el 20 %." | Barra de fondeo |
+| 15 | Nahuel Berensztein | 0:30 | "Eso equivale a unos 11.600 USD en dos años, en nuestra proyección optimista. ¿Seguimos?" | La barra se completa |
 
 Total aproximado: 5 minutos. El texto completo suma unas 470 palabras, unos 4 minutos leídos a ritmo de charla.
 

@@ -35,6 +35,14 @@
     $('hdr-tag').textContent = story.meta.tagline;
     document.title = story.meta.title;
 
+    var speakerEl = $('hdr-speaker');
+    var currentSpeaker = '';
+    function setSpeaker(name) {
+      if (!speakerEl || !name || name === currentSpeaker) return;
+      currentSpeaker = name;
+      speakerEl.textContent = name;
+    }
+
     /* ---------- Capas de fotos (una por escena) ---------- */
     var layers = [];
     var layerBySrc = {};
@@ -65,11 +73,17 @@
         var L = makeLayer(scene);
         scene.steps.forEach(function (step) {
           n++;
-          items.push({ kind: 'step', n: n, act: act, scene: scene, step: step, layer: L });
-          if (story.gate && n === story.gate.afterStep) items.push({ kind: 'gate' });
+          var spk = step.speaker || (n <= 6 ? 'Pablo Acevedo Areco' : n <= 10 ? 'Jordan Ariel Calle Gutierrez' : (n === 11 || n === 12) ? 'Guido Hernan Campo' : 'Nahuel Berensztein');
+          items.push({ kind: 'step', n: n, act: act, scene: scene, step: step, layer: L, speaker: spk });
+          if (story.gate && n === story.gate.afterStep) {
+            items.push({ kind: 'gate', speaker: (story.gate.speaker || 'Pablo Acevedo Areco') });
+          }
         });
       });
     });
+    if (items.length > 0 && items[0].speaker) {
+      setSpeaker(items[0].speaker);
+    }
     var totalSteps = n;
     items.forEach(function (it, i) {
       if (it.kind !== 'gate') return;
@@ -211,6 +225,9 @@
       if (best !== activeIndex) {
         activeIndex = best;
         items.forEach(function (o, k) { o.card.classList.toggle('is-active', k === best); });
+      }
+      if (it && it.speaker) {
+        setSpeaker(it.speaker);
       }
 
       var special = null;

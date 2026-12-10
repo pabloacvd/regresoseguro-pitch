@@ -49,13 +49,14 @@ body { margin: 0; background: var(--night); color: var(--ink); font-family: var(
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
 /* ---------- Header ---------- */
-.rs-header { position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 50; display: flex; align-items: center; padding: 0 1.25rem;
+.rs-header { position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 50; display: flex; align-items: center; justify-content: space-between; padding: 0 1.25rem;
   background: var(--header-bg); color: var(--header-ink); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
   font-family: var(--font-ui); font-size: 0.95rem; transition: background 1.2s ease, color 1.2s ease; }
 .rs-header__brand { display: flex; gap: 0.5ch; min-width: 0; white-space: nowrap; align-items: baseline; }
 .rs-header__name { font-weight: 700; letter-spacing: 0.01em; }
 .rs-header__sep { opacity: 0.6; }
 .rs-header__tag { font-weight: 400; opacity: 0.88; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.rs-header__speaker { font-weight: 600; font-size: 0.88rem; opacity: 0.92; white-space: nowrap; margin-left: 1rem; flex-shrink: 0; text-align: right; transition: opacity 0.25s ease; }
 .rs-header__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,0.12); }
 .rs-header__fill { height: 100%; width: 0%; background: var(--amber); transition: width 0.15s linear; }
 
@@ -135,6 +136,7 @@ body[data-theme="cream"] .card__pill { color: #FFF8EC; }
 @media (max-width: 760px) {
   :root { --panel-w: calc(100vw - 1.5rem); }
   .rs-header { padding: 0 0.75rem; font-size: 0.82rem; }
+  .rs-header__speaker { font-size: 0.76rem; margin-left: 0.5rem; }
   .card { left: 0.75rem; bottom: 2.6rem; padding: 1rem 1.1rem 1.1rem; max-height: 52vh; }
   .card__text { font-size: 1.1rem; line-height: 1.38; }
   .card--gate { bottom: 10vh; }

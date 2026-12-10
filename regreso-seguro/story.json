@@ -26,6 +26,7 @@
   ],
   "gate": {
     "afterStep": 6,
+    "speaker": "Pablo Acevedo Areco",
     "question": "Si 8 de cada 10 personas con este perfil ya vivieron esto y nadie lo resuelve, ¿estamos frente a un problema real y sin dueño? ¿Estamos a orillas de un océano azul?",
     "claimRefs": ["c02"],
     "meaning": "Único cambio global de la historia: la noche azul amanece y la luz pasa de fría a cálida"
@@ -67,6 +68,7 @@
           "steps": [
             {
               "beat": "ordinary-world",
+              "speaker": "Pablo Acevedo Areco",
               "text": "Sábado, 23:40, Palermo. Nicolás tiene 31 años y un auto que cuida como el primer día. Sale con su grupo, como casi todos los fines de semana. Esta noche, el auto lo espera en la puerta.",
               "note": "Nicolás es un personaje basado en nuestro user persona",
               "claimRefs": ["c00"],
@@ -83,6 +85,7 @@
           "steps": [
             {
               "beat": "trigger",
+              "speaker": "Pablo Acevedo Areco",
               "text": "Hace poco, un conocido suyo tuvo problemas legales por manejar habiendo tomado. La ley nacional de Alcohol Cero prohíbe conducir con cualquier cantidad de alcohol en sangre. Nicolás lo sabe y quiere cumplirla.",
               "claimRefs": ["c06"],
               "camera": { "zoom": [1.1, 1.35], "focus": [52, 80] },
@@ -98,6 +101,7 @@
           "steps": [
             {
               "beat": "friction",
+              "speaker": "Pablo Acevedo Areco",
               "symptom": "A",
               "beatLabel": "Síntoma A",
               "text": "Pide un Uber o un taxi. Él vuelve a casa, pero su auto no: queda toda la noche en la calle y mañana hay que ir a buscarlo. El 80% de las personas como Nicolás, dejan el auto estacionado por haber tomado.",
@@ -115,6 +119,7 @@
           "steps": [
             {
               "beat": "friction",
+              "speaker": "Pablo Acevedo Areco",
               "symptom": "B",
               "beatLabel": "Síntoma B",
               "text": "Otras noches directamente no sale. 8 de cada 10 personas descartan un plan porque no tenían cómo volver con su auto. El grupo sale igual, y Nicolás se queda en casa.",
@@ -132,6 +137,7 @@
           "steps": [
             {
               "beat": "friction",
+              "speaker": "Pablo Acevedo Areco",
               "symptom": "C",
               "beatLabel": "Síntoma C",
               "text": "Y a veces se la juega: \"son pocas cuadras\". Es la peor opción. En Argentina mueren, en promedio, 11 personas por día en siniestros viales.",
@@ -150,6 +156,7 @@
           "steps": [
             {
               "beat": "refusal",
+              "speaker": "Pablo Acevedo Areco",
               "text": "Nicolás tiene tres opciones: dejar el auto, cancelar la salida o salir sin auto. En nuestra investigación no encontramos nada que lleve a la persona y a su auto, juntos, a casa.",
               "claimRefs": ["c12"],
               "camera": { "zoom": [1.15, 1.0], "focus": [55, 60] },
@@ -173,6 +180,7 @@
           "steps": [
             {
               "beat": "criteria",
+              "speaker": "Jordan Ariel Calle Gutierrez",
               "text": "Una solución real lleva a la persona y a su auto. Pero sólo 4 de cada 10 encuestados dejarían manejar su auto a un extraño. Por eso Regreso Seguro compite por confianza, no por precio. Aún siendo más caro que el taxi, el problema que resolvemos es distinto.",
               "claimRefs": ["c04"],
               "camera": { "zoom": [1.06, 1.16], "focus": [47, 55], "rotate": [1, 0] },
@@ -188,6 +196,7 @@
           "steps": [
             {
               "beat": "solution-in-context",
+              "speaker": "Jordan Ariel Calle Gutierrez",
               "mirrors": "A",
               "beatLabel": "Responde al síntoma A",
               "text": "Desde el celular pedís un conductor validado. Él maneja tu auto y vos vas de acompañante. Los dos llegan juntos a tu casa: el auto ya no queda atrás.",
@@ -204,6 +213,7 @@
           "steps": [
             {
               "beat": "solution-in-context",
+              "speaker": "Jordan Ariel Calle Gutierrez",
               "mirrors": "B",
               "beatLabel": "Responde al síntoma B",
               "text": "Inmediato o programado, con la tarifa visible antes de confirmar. 8 de cada 10 querrían salir en su auto sabiendo que pueden volver con él. Nicolás sale sin resignar ningún plan.",
@@ -221,6 +231,7 @@
           "steps": [
             {
               "beat": "solution-in-context",
+              "speaker": "Jordan Ariel Calle Gutierrez",
               "mirrors": "C",
               "beatLabel": "Responde al síntoma C",
               "text": "Chofer con identidad, licencia y antecedentes validados. Test de alcoholemia registrado, checklist del auto, seguimiento en vivo y botón de emergencia. Nadie se la juega, y todo queda registrado.",
@@ -237,6 +248,7 @@
           "steps": [
             {
               "beat": "differentiators",
+              "speaker": "Guido Hernan Campo",
               "beatLabel": "Prueba",
               "special": "jira",
               "tall": 1.5,
@@ -247,6 +259,7 @@
             },
             {
               "beat": "differentiators",
+              "speaker": "Guido Hernan Campo",
               "beatLabel": "Modelo de negocio",
               "special": "phones",
               "tall": 1.5,
@@ -272,6 +285,7 @@
           "steps": [
             {
               "beat": "new-world",
+              "speaker": "Nahuel Berensztein",
               "mirrorOf": 1,
               "text": "Volvamos a la noche del sábado, son las 3AM, Nicolás llegó a su casa y su auto quedó estacionado en frente. No tuvo que manejar tomado y a la mañana se despierta sin preocupaciones.",
               "camera": { "zoom": [1.1, 1.0], "focus": [42, 45] },
@@ -279,6 +293,7 @@
             },
             {
               "beat": "next-step",
+              "speaker": "Nahuel Berensztein",
               "beatLabel": "El pedido",
               "special": "funding-ask",
               "tall": 1.3,
@@ -289,6 +304,7 @@
             },
             {
               "beat": "next-step",
+              "speaker": "Nahuel Berensztein",
               "beatLabel": "Cierre",
               "special": "funding-close",
               "text": "En la proyección de Profit & Loss, eso equivale a unos 11.600USD en dos años. Y ahora nos gustaría dedicar los minutos que nos quedan para aclarar dudas y responder preguntas. ¡Muchas gracias!",
