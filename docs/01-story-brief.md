@@ -43,20 +43,20 @@
 
 | # | Beat | El inversor lee | Imagen y cámara | Espeja | Afirmación |
 |---|---|---|---|---|---|
-| 7 | `criteria` | Una solución real lleva a la persona y a su auto, y se gana la confianza. Solo 4 de cada 10 dejarían manejar su auto sin condiciones. Por eso Regreso Seguro compite por confianza, no por precio. | IMG-07 · calle al amanecer, la cámara orbita al asiento del conductor | — | c04 |
+| 7 | `criteria` | Una solución real lleva a la persona y a su auto. Pero sólo 4 de cada 10 encuestados dejarían manejar su auto a un extraño. Por eso Regreso Seguro compite por confianza, no por precio. Aún siendo más caro que el taxi, el problema que resolvemos es distinto. | IMG-07 · calle al amanecer, la cámara orbita al asiento del conductor | — | c04 |
 | 8 | `solution-in-context` | Desde el celular pedís un conductor validado. Él maneja tu auto y vos vas de acompañante. Los dos llegan juntos a tu casa: el auto ya no queda atrás. | IMG-08 · recorrido en auto por la ciudad | Síntoma A | — |
 | 9 | `solution-in-context` | Inmediato o programado, con la tarifa visible antes de confirmar. 8 de cada 10 querrían salir en su auto sabiendo que pueden volver con él. Nicolás sale sin resignar ningún plan. | IMG-09 · entrega de llaves en la puerta del restaurante | Síntoma B | c03 |
 | 10 | `solution-in-context` | Chofer con identidad, licencia y antecedentes validados. Test de alcoholemia registrado, checklist del auto, seguimiento en vivo y botón de emergencia. Nadie se la juega, y todo queda registrado. | IMG-10 · revisión del auto, zoom en el detalle | Síntoma C | — |
-| 11 | `differentiators` | Validamos el problema con 375 respuestas. Después, cuatro sprints: 53 de 53 historias terminadas y un MVP publicado, con vistas de pasajero y de chofer. El producto ya existe. | Reporte de Jira (53 historias por epic/assignee en 4 sprints) sube a escena | Prueba | c08 |
-| 12 | `differentiators` | Hoy ninguna alternativa lleva a la persona y al auto juntos. Ganamos con una comisión por cada viaje, una membresía opcional, y el Pack Fin de Semana, para quienes salen seguido. | Capturas reales del MVP suben a escena sobre IMG-11 | Modelo de negocio | c11, c12 |
+| 11 | `differentiators` | Validamos el problema con entrevistas y encuestas. Diseñamos una solución que responde a la necesidad del mercado y lo desarrollamos en cuatro sprints: 53 historias terminadas y un MVP publicado, con vistas de pasajero y de chofer. El producto ya existe. | Reporte de Jira (53 historias por epic/assignee en 4 sprints) sube a escena | Prueba | c08 |
+| 12 | `differentiators` | Hoy ninguna alternativa lleva a la persona y al auto juntos. La oferta es única, la oportunidad es ahora. El modelo de negocio está basado en la comisión por cada viaje, y una membresía opcional, como el Pack Fin de Semana, para quienes salen seguido. | Capturas reales del MVP suben a escena sobre IMG-11 | Modelo de negocio | c11, c12 |
 
 ## ACTO III · ¿Y ahora? (amanecer, luz crema)
 
 | # | Beat | El inversor lee | Imagen y cámara | Significado | Afirmación |
 |---|---|---|---|---|---|
-| 13 | `new-world` | Misma noche, 03:10. Nicolás llega a su casa y su auto llega con él. Nadie manejó tomado y nadie tuvo que volver a buscar nada. | IMG-12 · misma composición del beat 1, ahora cálida | Antes y después en el mismo lugar | — |
+| 13 | `new-world` | Volvamos a la noche del sábado, son las 3AM, Nicolás llegó a su casa y su auto quedó estacionado en frente. No tuvo que manejar tomado y a la mañana se despierta sin preocupaciones. | IMG-12 · misma composición del beat 1, ahora cálida | Antes y después en el mismo lugar | — |
 | 14 | `next-step` (el pedido) | Necesitamos 31.810 USD para operar el primer año. Ya conseguimos más del 60%. Necesitamos 10.000 USD. A cambio, te ofrecemos el 20% del resultado neto acumulado durante los primeros dos años. | IMG-12 + barra de fondeo (21.810 llena, 10.000 por completar) | La decisión | c09 |
-| 15 | `next-step` (cierre) | En la proyección de P&L, eso equivale a unos 11.600 USD en dos años. Ahora tenemos 10-15 minutos para revisar todo el proyecto y los números en detalle. ¿Seguimos? | La barra se completa, la escena queda en el amanecer | Cierre y llamado a la acción | c10 |
+| 15 | `next-step` (cierre) | En la proyección de Profit & Loss, eso equivale a unos 11.600USD en dos años. Y ahora nos gustaría dedicar los minutos que nos quedan para aclarar dudas y responder preguntas. ¡Muchas gracias! | La barra se completa, la escena queda en el amanecer | Cierre y llamado a la acción | c10 |
 
 > **Nota sobre el paso 15:** en la aprobación se pidió usar el escenario optimista como correcto. El texto lo presenta como **proyección del equipo**, no como promesa.
 

@@ -173,7 +173,7 @@
           "steps": [
             {
               "beat": "criteria",
-              "text": "Una solución real lleva a la persona y a su auto, y se gana la confianza. Solo 4 de cada 10 dejarían manejar su auto sin condiciones. Por eso Regreso Seguro compite por confianza, no por precio.",
+              "text": "Una solución real lleva a la persona y a su auto. Pero sólo 4 de cada 10 encuestados dejarían manejar su auto a un extraño. Por eso Regreso Seguro compite por confianza, no por precio. Aún siendo más caro que el taxi, el problema que resolvemos es distinto.",
               "claimRefs": ["c04"],
               "camera": { "zoom": [1.06, 1.16], "focus": [47, 55], "rotate": [1, 0] },
               "meaning": "El criterio de decisión es la confianza: la cámara orbita hacia el asiento del conductor"
@@ -240,7 +240,7 @@
               "beatLabel": "Prueba",
               "special": "jira",
               "tall": 1.5,
-              "text": "Validamos el problema con 375 respuestas. Después, cuatro sprints: 53 de 53 historias terminadas y un MVP publicado, con vistas de pasajero y de chofer. El producto ya existe.",
+              "text": "Validamos el problema con entrevistas y encuestas. Diseñamos una solución que responde a la necesidad del mercado y lo desarrollamos en cuatro sprints: 53 historias terminadas y un MVP publicado, con vistas de pasajero y de chofer. El producto ya existe.",
               "claimRefs": ["c08"],
               "camera": { "zoom": [1.1, 1.1], "focus": [50, 50], "dim": [0.45, 0.45], "blur": [4, 4] },
               "meaning": "Prueba: el reporte de Jira con las 53 historias y sprints sube a escena sobre la ciudad desenfocada"
@@ -250,7 +250,7 @@
               "beatLabel": "Modelo de negocio",
               "special": "phones",
               "tall": 1.5,
-              "text": "Hoy ninguna alternativa lleva a la persona y al auto juntos. Ganamos con una comisión por cada viaje, una membresía opcional, y el Pack Fin de Semana, para quienes salen seguido.",
+              "text": "Hoy ninguna alternativa lleva a la persona y al auto juntos. La oferta es única, la oportunidad es ahora. El modelo de negocio está basado en la comisión por cada viaje, y una membresía opcional, como el Pack Fin de Semana, para quienes salen seguido.",
               "claimRefs": ["c11", "c12"],
               "camera": { "zoom": [1.1, 1.1], "focus": [50, 50], "dim": [0.45, 0.45], "blur": [4, 4] },
               "meaning": "Modelo de negocio: las capturas reales del MVP suben a escena sobre la ciudad desenfocada"
@@ -273,7 +273,7 @@
             {
               "beat": "new-world",
               "mirrorOf": 1,
-              "text": "Misma noche, 03:10. Nicolás llega a su casa y su auto llega con él. Nadie manejó tomado y nadie tuvo que volver a buscar nada.",
+              "text": "Volvamos a la noche del sábado, son las 3AM, Nicolás llegó a su casa y su auto quedó estacionado en frente. No tuvo que manejar tomado y a la mañana se despierta sin preocupaciones.",
               "camera": { "zoom": [1.1, 1.0], "focus": [42, 45] },
               "meaning": "Antes y después en el mismo lugar: repite la composición del paso 1, ahora cálida"
             },
@@ -291,7 +291,7 @@
               "beat": "next-step",
               "beatLabel": "Cierre",
               "special": "funding-close",
-              "text": "En la proyección del escenario optimista, eso equivale a unos 11.600 USD en dos años. Ahora tenemos 10-15 minutos para revisar todo el proyecto y los números en detalle. ¿Seguimos?",
+              "text": "En la proyección de Profit & Loss, eso equivale a unos 11.600USD en dos años. Y ahora nos gustaría dedicar los minutos que nos quedan para aclarar dudas y responder preguntas. ¡Muchas gracias!",
               "claimRefs": ["c10"],
               "camera": { "zoom": [1.0, 1.0], "focus": [42, 45] },
               "meaning": "Cierre y llamado a la acción: la barra se completa y la escena queda en el amanecer"
