@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const out = resolve(process.cwd(), process.argv[2] || resolve(root, 'regreso-seguro.html'));
 
-const MIME = { '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2' };
+const MIME = { '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2', '.svg': 'image/svg+xml' };
 const dataUri = (rel, base = root) => {
   const p = resolve(base, rel);
   return `data:${MIME[extname(p)]};base64,${readFileSync(p).toString('base64')}`;
@@ -35,6 +35,7 @@ const js = read('engine/app.js');
 
 /* 4. Ensamblado a partir de index.html */
 let html = read('index.html');
+html = html.replace(/<link rel="icon" type="image\/svg\+xml" href="\.\/([^"]+)">/, (_, rel) => `<link rel="icon" type="image/svg+xml" href="${dataUri(rel)}">`);
 html = html.replace(/<link rel="stylesheet" href="\.\/styles\/main\.css">/, () => `<style>\n${css}\n</style>`);
 html = html.replace(/<script src="\.\/engine\/app\.js"><\/script>/, () => `<script>\n${safeScript(js)}\n</script>`);
 html = html.replace(
@@ -44,7 +45,7 @@ html = html.replace(
 
 /* 5. Verificaciones */
 const problems = [];
-if (/<link\b/i.test(html)) problems.push('quedó un <link>');
+if (/<link\b(?![^>]*href="data:)/i.test(html)) problems.push('quedó un <link>');
 if (/\bsrc="(?!data:)/i.test(html) && /<script[^>]+src=/i.test(html)) problems.push('script externo');
 if (/https?:\/\/(?!www\.w3\.org)/i.test(html.replace(/<meta name="description"[^>]*>/, ''))) problems.push('URL externa');
 if (/\bIBM\b|carbon|plex/i.test(html.replace(/data:[^"')]+/g, ''))) problems.push('aparece IBM/Carbon/Plex');
